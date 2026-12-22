@@ -1,0 +1,28 @@
+{
+  "name": "@superfoodreviewlab/buyer-calculators",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic ownership-cost, dosage, coverage, and sizing formulas used by Superfood Review Lab interactive buyer tools.",
+  "type": "module",
+  "main": "./calculators.mjs",
+  "exports": {
+    ".": "./calculators.mjs",
+    "./reference.json": "./calculators-reference.json"
+  },
+  "scripts": {
+    "test": "node --test ./calculators.test.mjs"
+  },
+  "keywords": [
+    "ownership-cost-calculator",
+    "unit-cost",
+    "obd2-roi",
+    "red-light-therapy-fluence",
+    "3d-filament-cost",
+    "sea-moss-dosage",
+    "gps-tracker-cost",
+    "acoustic-panel-coverage",
+    "carplay-landed-cost",
+    "menswear-size-converter"
+  ],
+  "homepage": "https://superfoodreviewlab.com/tools",
+  "license": "MIT"
+}
