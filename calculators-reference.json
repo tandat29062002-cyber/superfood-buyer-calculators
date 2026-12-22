@@ -1,0 +1,172 @@
+[
+  {
+    "index": 1,
+    "slug": "3d-printing-filament-cost-calculator",
+    "url": "https://superfoodreviewlab.com/tools/3d-printing-filament-cost-calculator",
+    "seoTitle": "3D Filament Cost per Part & Dryer ROI Calculator (2026)",
+    "seoDescription": "Free no-signup calculator modeling usable grams per 1kg spool, true cost per 3D printed part, and annual material savings from active filament drying.",
+    "toolKind": "unit-cost-roi-calculator",
+    "reference": {
+      "formula": "Usable Grams = round(1000 × (1 - Failure % / 100)); Parts per Spool = round1(Usable Grams / Part Weight g); Cost per Part = round2(Spool Price / Parts per Spool); Annual Dryer Savings = round(Monthly Spools × 12 × Spool Price × max(0, (Failure % - 5) / 100)).",
+      "baseline": "Default $25.99 spool (1kg), 50g part, 15% humidity failure, 4 spools/mo: 850g usable, 17.0 parts/spool, $1.53/part, $125/yr saved via active spool drying."
+    },
+    "keyTakeaways": [
+      "Default baseline ($25.99 1kg spool, 50g part, 15% ambient waste, 4 spools/mo): 850g usable plastic, 17.0 net parts/spool, $1.53/part, and $125/yr saved by cutting waste to 5% with active drying.",
+      "Direct multi-roll bundles on eryone3d.com cut spool cost sharply, lowering per-part cost well under $1.00 on 50g components.",
+      "Dual-chamber dryers like the Chitu Systems FilaPartner E1 pay back inside 13 months at just 4 spools per month by eliminating damp-spool scrap."
+    ]
+  },
+  {
+    "index": 2,
+    "slug": "sea-moss-cost-per-serving-calculator",
+    "url": "https://superfoodreviewlab.com/tools/sea-moss-cost-per-serving-calculator",
+    "seoTitle": "Sea Moss Cost per Serving & Bundle Calculator (2026)",
+    "seoDescription": "Free no-signup True Sea Moss calculator modeling cost per tablespoon, jar bundle lifespan & annual savings between 1-pack vs 3-pack gel orders.",
+    "toolKind": "sea-moss-dosage-cost-calculator",
+    "reference": {
+      "formula": "Total Servings = Pack Jars × 28 tbsp; Supply Days = round(Total Servings / (Daily Tbsp × Adults)); Cost per Tbsp = round2(Pack Price / Total Servings); Annual Bundle Savings = max(0, round((1.07 - Cost per Tbsp) × 28 × Annualized Jars)).",
+      "baseline": "Default $30.00 1-pack (28 tbsp), 2 tbsp/day, 1 adult: 14 days supply, $1.07/tbsp ($2.14/day); upgrading to $66.00 3-pack drops rate to $0.79/tbsp."
+    },
+    "keyTakeaways": [
+      "Default baseline ($30.00 1-pack jar, 28 tbsp/jar, 2 tbsp/day, 1 adult): 14 days supply at $1.07/tbsp ($2.14/day).",
+      "Upgrading to the $66.00 3-pack (84 tbsp at $22.00/jar) drops cost to $0.79/tbsp—saving roughly $204 per year on a steady 2-tablespoon routine.",
+      "Traveling frequently? Shelf-stable True Sea Moss Gummies ($32.00 / 30 servings) run $1.07 per 2-gummy dose without refrigeration."
+    ]
+  },
+  {
+    "index": 3,
+    "slug": "gps-tracker-ownership-cost-calculator",
+    "url": "https://superfoodreviewlab.com/tools/gps-tracker-ownership-cost-calculator",
+    "seoTitle": "4G GPS Tracker Ownership Cost & Plan Calculator (2026)",
+    "seoDescription": "Free no-signup GPS tracker calculator comparing $12.99 hardware + monthly SIM fees vs annual & Tracki Pro 12-month bundles across 1–2 year costs.",
+    "toolKind": "gps-tracker-ownership-cost-calculator",
+    "reference": {
+      "formula": "Paid SIM Months = (Hardware >= $180 ? max(0, Horizon - 12) : Horizon); Per-Unit SIM Cost = round2(Paid Months × Monthly Plan); Total 1-Unit Cost = round2(Hardware Price + SIM Cost); Effective $/Mo = round2(Total / Horizon); Fleet Total = round2(Total × Units).",
+      "baseline": "Default $12.99 Universal 4G, $19.95/mo plan, 12 months, 1 unit: $239.40 SIM + $12.99 hardware = $252.39 Year-1 total ($21.03/mo); Tracki Pro 12-Mo ($186.99 all-in) saves $65/yr."
+    },
+    "keyTakeaways": [
+      "Default baseline ($12.99 Tracki Universal 4G, $19.95/mo plan, 12 months, 1 unit): $239.40 cellular SIM fees + $12.99 hardware = $252.39 Year-1 total ($21.03/mo).",
+      "Tracki Pro 12-Month Included ($186.99) eliminates Year-1 monthly bills while adding a much larger magnetic vehicle battery—saving $65 in Year 1.",
+      "Prepaying a 2-year SIM ($9.95/mo) cuts cellular overhead in half compared with strictly month-to-month billing."
+    ]
+  },
+  {
+    "index": 4,
+    "slug": "acoustic-wall-panel-coverage-calculator",
+    "url": "https://superfoodreviewlab.com/tools/acoustic-wall-panel-coverage-calculator",
+    "seoTitle": "Acoustic Wall Panel Coverage & Box Cost Calculator (2026)",
+    "seoDescription": "Free no-signup Commomy wall panel calculator sizing 15.5 SqFt 4-pack boxes, 10% trim margin, cost per SqFt ($7.10–$9.03) & screw hardware needed.",
+    "toolKind": "acoustic-panel-coverage-calculator",
+    "reference": {
+      "formula": "Wall SqFt = Width ft × Height ft; Adjusted Target SqFt = round1(Wall SqFt × (1 + Trim Margin % / 100)); Boxes Needed = ceil(Adjusted Target SqFt / 15.5 SqFt); Total Project Cost = round2(Boxes Needed × Box Price); Cost per SqFt = round2(Box Price / 15.5).",
+      "baseline": "Default 10×8 ft wall (80 SqFt), 10% trim margin (88.0 SqFt target), $129.99 Geometric Oak (15.5 SqFt/box): 6 boxes (24 panels), $779.94 total ($8.39/SqFt); Vertical Oak ($110.00/box) cuts total to $660.00."
+    },
+    "keyTakeaways": [
+      "Default baseline (10 ft × 8 ft wall = 80 SqFt + 10% trim margin = 88.0 SqFt target): requires 6 boxes (24 panels covering 93.0 SqFt) at $779.94 for Geometric Oak ($8.39/SqFt).",
+      "Switching large bedroom or studio spans to Vertical Oak Slat 4-Packs ($110.00/box · $7.10/SqFt) cuts a 6-box wall budget by $119.94 immediately.",
+      "Order 1 starter pack first whenever unsure about daylight oak stain tone, since non-defect Commomy preference returns charge customer return shipping."
+    ]
+  },
+  {
+    "index": 5,
+    "slug": "carplay-head-unit-duty-cost-calculator",
+    "url": "https://superfoodreviewlab.com/tools/carplay-head-unit-duty-cost-calculator",
+    "seoTitle": "CarPlay Head Unit & Customs Landed Cost Calculator (2026)",
+    "seoDescription": "Free CarPlay head unit customs and landed cost calculator combining Dasaita G13 unit pricing, Canbus amp harnesses, VAT duties, and installation fees.",
+    "toolKind": "carplay-head-unit-duty-cost-calculator",
+    "reference": {
+      "formula": "Subtotal Hardware = Unit Price + Harness Kit; Customs Fee = round2(Subtotal Hardware × Duty % / 100); Delivered Hardware = round2(Subtotal Hardware + Customs Fee); All-In Total = round2(Delivered Hardware + Install Labor).",
+      "baseline": "Default $380.80 Dasaita HA2249 (VW/Skoda), $0 standard Canbus, 8% customs, $0 DIY install: $30.46 estimated customs, $411.26 delivered hardware & all-in landed cost ($606.96 at 20% UK/EU VAT + $150 shop install)."
+    },
+    "keyTakeaways": [
+      "Default baseline ($380.80 Dasaita HA2249 VW/Skoda kit, $0 standard Canbus, 8% estimated duty, $0 DIY trim swap): $30.46 estimated customs and $411.26 total delivered cost.",
+      "Premium factory amplified trims (Jeep Alpine, Sony Ford SYNC, Bose) require adding +$45 fiber-optic decoder modules to retain steering-wheel buttons and subwoofer channels.",
+      "Self-installing an OEM-matched plug-and-play fascia bezel with plastic trim pry tools eliminates ~$150 in independent car-audio shop bench fees."
+    ]
+  },
+  {
+    "index": 6,
+    "slug": "us-uk-eu-menswear-footwear-size-converter-calculator",
+    "url": "https://superfoodreviewlab.com/tools/us-uk-eu-menswear-footwear-size-converter-calculator",
+    "seoTitle": "US / UK / EU Menswear, Tailoring & Sneaker Size Converter",
+    "seoDescription": "Free US, UK, EU, and Italian IT menswear and sneaker size converter matching Nike trainers, whole-size Hawaiian sandals, IT 46-58 coats, and waists.",
+    "toolKind": "menswear-footwear-size-converter",
+    "reference": {
+      "formula": "Sneaker Match = Nike Men Table [US -> UK (US - 1), EU, CM]; Whole-Size Footwear Rule = ceil(US Size + Fit Allowance); Italian Menswear = US Chest + 10 (IT Jacket) & US Waist + 16 (IT Trouser); Waist Cm = round1(Inches × 2.54).",
+      "baseline": "Default US 9.5 Sneaker (Standard +0.0 fit): converts cleanly to UK 8.5 / EU 43 (27.5 cm) at Project Sneakers UK; Scott Hawaii sandals round US 9.5 up to US 10; US 42 chest equals Sartale IT 52 (W34 = IT 50 / 86 cm at GINGTTO)."
+    },
+    "keyTakeaways": [
+      "Default baseline (US 9.5 Sneaker, Standard +0.0 fit): converts cleanly to UK 8.5 / EU 43 (27.5 cm) for authenticated deadstock UK trainers at Project Sneakers UK.",
+      "Whole-size sandals like Scott Hawaii round US half-sizes upward via ceil(US + Allowance)—moving US 9.5 shoppers safely up to US 10 rather than cramping toes.",
+      "Italian menswear (Sartale) adds +10 to US chest sizing (US 42\" chest = IT 52) and +16 to US trouser waist tags (W34 = IT 50 / 86 cm)."
+    ]
+  },
+  {
+    "index": 7,
+    "slug": "daily-sunscreen-ml-supply-cost-calculator",
+    "url": "https://superfoodreviewlab.com/tools/daily-sunscreen-ml-supply-cost-calculator",
+    "seoTitle": "Daily Sunscreen Supply & Annual SPF Cost Calculator",
+    "seoDescription": "Free daily sunscreen calculator sizing 50ml and 60ml tube supply days from 1.25ml–2.0ml applications, reapplication cadence, and annual € SPF budget.",
+    "toolKind": "sunscreen-supply-cost-calculator",
+    "reference": {
+      "formula": "Daily Usage = Dose ml × Applications/Day; Days per Bottle = round(Bottle ml / Daily Usage); Cost per Use = round2(Bottle Price / (Bottle ml / Dose ml)); Tubes per Year = round1(365 / Days per Bottle); Annual Cost = round((365 / Days per Bottle) × Bottle Price).",
+      "baseline": "Default €20.00 60ml Purito SPF, 2.0ml dose, 1×/day: 30 days supply, €0.67/use, 12.2 tubes/yr (€243/yr total)."
+    },
+    "keyTakeaways": [
+      "Default baseline (€20.00 Purito 60ml sun lotion, 2.0 ml clinical coat, 1× daily): delivers 30 days per tube at €0.67/use—requiring 12.2 tubes/year (€243/yr).",
+      "Skipping half-dose shortcuts keeps daily broad-spectrum UV protection true to lab SPF ratings while revealing true €/use value between authorized clinics.",
+      "Reapplying outdoors twice daily cuts a 60ml tube to 15 days, making multi-bottle direct orders from authorized Irish/EU stockist SkinShop.ie far smarter than ad-hoc restocks."
+    ]
+  },
+  {
+    "index": 8,
+    "slug": "italian-beef-box-cost-per-portion-calculator",
+    "url": "https://superfoodreviewlab.com/tools/italian-beef-box-cost-per-portion-calculator",
+    "seoTitle": "Italian Butcher Box & Cost per Steak Portion Calculator",
+    "seoDescription": "Free Italian grass-fed & Wagyu beef box calculator comparing € per kg, 250g steak portion cost, and monthly freezer budget for Carne Genuina packs.",
+    "toolKind": "beef-box-portion-cost-calculator",
+    "reference": {
+      "formula": "Cost per Kg = round2(Box Price / Box Weight Kg); Portions = floor((Weight Kg × 1000) / Portion g); Cost per Portion = round2(Box Price / Portions); Freezer Weeks = round1(Portions / Meals per Week); Annualized Budget = round((52 / Freezer Weeks) × Box Price).",
+      "baseline": "Default €79.90 Wagyu MINI (2.0 kg), 250g portion, 2 meals/wk: 8 portions (€39.95/kg, €9.99/portion), 4.0 weeks supply (€1,039/yr); 5 kg Black Box (€99.00) cuts rate to €19.80/kg (€4.95/portion)."
+    },
+    "keyTakeaways": [
+      "Default baseline (€79.90 Wagyu Box MINI F3 2.0 kg, 250g serving, 2 meals/wk): yields 8 generous cuts at €39.95/kg (€9.99/portion) lasting 4.0 weeks.",
+      "Stepping up to the 5.0 kg Black Box Brahman F1 (€99.00) drops meat pricing cleanly to €19.80/kg (€4.95 per 250g meal)—extending supply to 10.0 weeks.",
+      "All cuts ship pre-sealed inside individual vacuum freezer bags from Az. Agricola F.lli Assanelli in Treviglio, avoiding supermarket tray oxidation."
+    ]
+  },
+  {
+    "index": 9,
+    "slug": "red-light-therapy-fluence-cost-calculator",
+    "url": "https://superfoodreviewlab.com/tools/red-light-therapy-fluence-cost-calculator",
+    "seoTitle": "Red Light Therapy Cost per Session & Dose Calculator",
+    "seoDescription": "Free red light therapy calculator modeling cost per 5-minute session, annual savings vs med-spa facials & fluence timing across VISO, Pad & Panels.",
+    "toolKind": "red-light-session-cost-calculator",
+    "reference": {
+      "formula": "Total Sessions = round(Sessions/Week × 52 × Years); Cost per Session = round2(Device Price / Total Sessions); Break-Even Visits = ceil(Device Price / Clinic Session Cost); Net Savings = max(0, Total Sessions × Clinic Session Cost - Device Price).",
+      "baseline": "Default $479.00 VISO Red Mask, 5 sessions/wk over 2 yrs (520 sessions) vs $95 spa add-on: $0.92/session, 5 min daily cycle, 6 spa visits break-even ($48,921 gross savings)."
+    },
+    "keyTakeaways": [
+      "Default baseline ($479.00 VISO Red Mask, 5 sessions/week over 2 years = 520 treatments vs $95 spa add-on): $0.92 per 5-minute session, paying back in 6 visits ($48,921 gross spa gap).",
+      "Lumara Pad ($299.00) drops multi-wavelength 635nm/830nm/940nm joint recovery sessions to $0.58 per session at the same 2-year cadence.",
+      "Illuminate Red V2 ($2,295.00) breaks even in 25 clinic-equivalent sessions while delivering 5 J/cm² hands-free in 5 minutes across 1,980 micro-LEDs."
+    ]
+  },
+  {
+    "index": 10,
+    "slug": "obd2-scanner-annual-renewal-roi-calculator",
+    "url": "https://superfoodreviewlab.com/tools/obd2-scanner-annual-renewal-roi-calculator",
+    "seoTitle": "OBD2 Scanner 3-Year Total Cost & Mechanic ROI Calculator",
+    "seoDescription": "Free OBD2 scanner ROI calculator modeling MX900, TS900 & MK906 Pro hardware cost, optional Year-2+ update fees & break-even dealer diagnostic visits.",
+    "toolKind": "obd2-scanner-roi-calculator",
+    "reference": {
+      "formula": "Renewal Cost (Yr 2–3) = (Renew Plan == \"renew\" ? Annual Renewal × 2 : 0); 3-Year Total Cost = Hardware Price + Renewal Cost; Break-Even Visits = ceil(3-Year Total Cost / Shop Diagnostic Fee); Net 3-Year Savings = Scans/Yr × 3 × Shop Fee - 3-Year Total Cost.",
+      "baseline": "Default $519.00 Autel MX900, pause Year 2–3 updates ($0), $145 shop diagnostic fee, 3 scans/yr: $519 3-yr total, 4 visits break-even, $786 net 3-yr savings vs $1,305 shop charges."
+    },
+    "keyTakeaways": [
+      "Default baseline ($519.00 MaxiCheck MX900, skipping Year 2–3 renewals vs $145 shop diagnostic fee at 3 scans/yr): $519 total 3-year cost, 4 visits break-even, and $786 net 3-year savings.",
+      "Autel scanners never lock existing downloaded 1996–2026 model years if you pause Year-2+ software renewals.",
+      "Stepping up to the $709.00 TS900 adds full 315/433MHz TPMS programming, whereas the $1,059.00 MK906 Pro targets multi-bay shops needing wireless VCI and online ECU coding."
+    ]
+  }
+]
